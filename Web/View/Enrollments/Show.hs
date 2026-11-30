@@ -36,7 +36,7 @@ instance View ShowView where
                 <tr>
                     <th>Avaliacao</th>
                     <th>Nota</th>
-                    <th>Acoes</th>
+                    <th>Ações</th>
                 </tr>
             </thead>
             <tbody>

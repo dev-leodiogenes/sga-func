@@ -1,0 +1,341 @@
+/* SGA-Func — Identidade visual */
+
+:root {
+    --sga-dark: #153b49;
+    --sga-teal: #087d78;
+    --sga-bg: #f4f7fa;
+    --sga-border: #dce4eb;
+    --sga-text: #162536;
+}
+
+/* Estrutura geral */
+body {
+    background: var(--sga-bg);
+    color: var(--sga-text);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+main.container {
+    max-width: 1200px;
+    padding-top: 12px;
+}
+
+h1, h2, h3, h4, h5 {
+    color: #172b3d;
+    font-weight: 650;
+}
+
+/* Barra superior */
+.navbar.bg-dark {
+    background: linear-gradient(90deg, #173e4b, #10313e) !important;
+    padding: 13px 0;
+    box-shadow: 0 2px 8px rgba(15, 39, 55, 0.08);
+}
+
+.navbar-brand {
+    font-size: 23px;
+    font-weight: 750;
+    letter-spacing: 0.3px;
+}
+
+.navbar .d-flex {
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.navbar a.text-white {
+    text-decoration: none;
+    font-size: 14px;
+    opacity: 0.92;
+    transition: opacity 0.2s;
+}
+
+.navbar a.text-white:hover {
+    opacity: 1;
+    color: #76e5d9 !important;
+}
+
+.navbar .btn-outline-light {
+    border-radius: 7px;
+    padding: 6px 16px;
+}
+
+/* Cartões */
+.card {
+    background: #fff;
+    border: 1px solid var(--sga-border);
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(25, 49, 68, 0.05);
+    transition: box-shadow 0.2s;
+}
+
+.card:hover {
+    box-shadow: 0 5px 16px rgba(25, 49, 68, 0.08);
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* Formulários */
+.form-control,
+.form-select {
+    border: 1px solid #cbd7e2;
+    border-radius: 7px;
+    background-color: #fff;
+    padding: 9px 13px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--sga-teal);
+    box-shadow: 0 0 0 3px rgba(8, 125, 120, 0.12);
+}
+
+.form-label {
+    font-weight: 550;
+}
+
+/* Tabelas */
+.table {
+    background: #fff;
+    border-color: #e1e8ee;
+    vertical-align: middle;
+}
+
+.table thead th {
+    background: #eaf0f4;
+    color: #23384a;
+    font-weight: 650;
+    border-bottom: 1px solid #d6e1e9;
+    padding: 12px;
+}
+
+.table tbody td {
+    padding: 11px 12px;
+}
+
+.table tbody tr:hover td {
+    background: #f1f8f8;
+}
+
+/* Botões */
+.btn-primary {
+    background: var(--sga-teal);
+    border-color: var(--sga-teal);
+    border-radius: 7px;
+}
+
+.btn-primary:hover {
+    background: #066b67;
+    border-color: #066b67;
+}
+
+.btn {
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    main.container {
+        padding-top: 8px;
+    }
+
+    .navbar .d-flex {
+        gap: 10px !important;
+    }
+}
+
+
+/* SGA Dashboard - Modelo A */
+
+.sga-dashboard > h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.6px;
+    margin-bottom: 4px;
+}
+
+.sga-dashboard > p.text-muted {
+    margin-bottom: 24px;
+}
+
+.sga-dashboard .sga-metric {
+    border-radius: 10px;
+    background: #ffffff;
+}
+
+.sga-dashboard .sga-metric .card-body {
+    min-height: 105px;
+    padding: 20px 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.sga-dashboard .sga-metric h2 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.sga-dashboard .sga-metric .display-6 {
+    font-size: 2rem;
+    font-weight: 650;
+    color: #173447;
+}
+
+.sga-dashboard .sga-metric {
+    border-left: 4px solid #087d78;
+}
+
+.sga-dashboard .sga-average {
+    border-radius: 10px;
+    border-left: 4px solid #087d78;
+}
+
+.sga-dashboard .sga-average .card-body {
+    padding: 20px 24px;
+}
+
+.sga-dashboard .sga-average h2 {
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.sga-dashboard .sga-average .display-6 {
+    color: #087d78;
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.sga-dashboard > h2.h4 {
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin: 26px 0 15px;
+}
+
+.sga-dashboard > table.table {
+    background: white;
+    border: 1px solid #dce4eb;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(25,49,68,0.05);
+    margin-bottom: 25px;
+}
+
+.sga-dashboard > table.table th {
+    background: #eaf0f4;
+}
+
+.sga-dashboard > section.card {
+    border-radius: 10px;
+}
+
+.sga-dashboard > section.card .table {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.sga-dashboard > section.card .table th {
+    background: #eaf0f4;
+}
+
+.sga-dashboard .table tbody td:last-child {
+    font-weight: 600;
+}
+
+
+/* SGA - Icones discretos */
+
+.sga-dashboard .sga-metric .card-body,
+.sga-dashboard .sga-average .card-body {
+    position: relative;
+    padding-left: 88px;
+    min-height: 105px;
+}
+
+.sga-dashboard .sga-metric .card-body::before,
+.sga-dashboard .sga-average .card-body::before {
+    content: "";
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    border-radius: 11px;
+    background-color: #e7f3f1;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 27px;
+}
+
+.sga-dashboard .row.g-3 > div:nth-child(1)
+.sga-metric .card-body::before {
+    background-image: url('/static/sga-icons/students.svg');
+}
+
+.sga-dashboard .row.g-3 > div:nth-child(2)
+.sga-metric .card-body::before {
+    background-image: url('/static/sga-icons/courses.svg');
+}
+
+.sga-dashboard .row.g-3 > div:nth-child(3)
+.sga-metric .card-body::before {
+    background-image: url('/static/sga-icons/enrollments.svg');
+}
+
+.sga-dashboard .sga-average .card-body::before {
+    background-image: url('/static/sga-icons/average.svg');
+}
+
+/* SGA - Acabamento das tabelas e acoes */
+
+.table {
+    border: 1px solid #dce4eb;
+    border-radius: 10px;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(25, 49, 68, 0.04);
+}
+
+.table thead th {
+    background: #e9f0f3;
+    color: #173447;
+    font-size: 14px;
+    padding: 14px 12px;
+}
+
+.table tbody td {
+    padding: 13px 12px;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    --bs-table-accent-bg: #f7f9fa;
+    --bs-table-bg-type: #f7f9fa;
+}
+
+.btn-outline-primary {
+    color: #087d78;
+    border-color: #087d78;
+    border-radius: 6px;
+}
+
+.btn-outline-primary:hover {
+    background: #087d78;
+    border-color: #087d78;
+    color: white;
+}
+
+.btn-outline-secondary {
+    color: #526477;
+    border-color: #b9c6d0;
+    border-radius: 6px;
+}
+
+.btn-outline-secondary:hover {
+    background: #526477;
+    border-color: #526477;
+    color: white;
+}
