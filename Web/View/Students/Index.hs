@@ -33,7 +33,7 @@ renderStudent student = [hsx|
         <td>{student.name}</td>
         <td>{student.email}</td>
         <td>
-            <a href={ShowStudentAction student.id} class="btn btn-sm btn-outline-primary">Ver</a>
+            <a href={ShowStudentAction student.id} class="btn btn-sm btn-outline-primary sga-action-btn"><i class="bi bi-eye me-1"></i> Ver</a>
             {editStudentButton student}
         </td>
     </tr>
@@ -42,11 +42,11 @@ renderStudent student = [hsx|
 createStudentButton :: Html
 createStudentButton =
     if (currentUser.role_ == "admin" || currentUser.role_ == "coordenador")
-        then [hsx|<a href={NewStudentAction} class="btn btn-primary">Novo estudante</a>|]
+        then [hsx|<a href={NewStudentAction} class="btn btn-primary"><i class="bi bi-plus-lg me-1"></i> Cadastrar estudante</a>|]
         else mempty
 
 editStudentButton :: Student -> Html
 editStudentButton student =
     if (currentUser.role_ == "admin" || currentUser.role_ == "coordenador")
-        then [hsx|<a href={EditStudentAction student.id} class="btn btn-sm btn-outline-secondary">Editar</a>|]
+        then [hsx|<a href={EditStudentAction student.id} class="btn btn-sm btn-outline-secondary sga-action-btn"><i class="bi bi-pencil-square me-1"></i> Editar</a>|]
         else mempty

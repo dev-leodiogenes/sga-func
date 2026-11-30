@@ -32,6 +32,19 @@ validarCadastroProfissional nome email perfil senha selecionadas encontradas = d
     exigir (perfil /= "coordenador" || encontradas == 0) CoordenadorComDisciplinas
     exigir (T.length (T.strip senha) >= 8) SenhaCurta
 
+-- Valida a edicao sem exigir uma nova senha.
+-- Preserva as regras de perfis e vinculos de disciplinas.
+validarEdicaoProfissional
+    :: Text -> Text -> Text -> Int -> Int
+    -> Either ErroCadastro ()
+validarEdicaoProfissional nome email perfil selecionadas encontradas = do
+    exigir (not (T.null (T.strip nome))) NomeObrigatorio
+    exigir (emailValido email) EmailInvalido
+    exigir (perfil == "professor" || perfil == "coordenador") PerfilInvalido
+    exigir (selecionadas == encontradas) DisciplinasInvalidas
+    exigir (perfil /= "professor" || encontradas > 0) ProfessorSemDisciplinas
+    exigir (perfil /= "coordenador" || encontradas == 0) CoordenadorComDisciplinas
+
 -- Retorna Left quando uma validacao falha
 exigir :: Bool -> ErroCadastro -> Either ErroCadastro ()
 exigir True _ = Right ()

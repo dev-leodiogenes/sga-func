@@ -17,8 +17,8 @@ instance View IndexView where
             </div>
 
             <a href={NewStaffUserAction}
-               class="btn btn-primary">
-                Cadastrar profissional
+               class="btn btn-primary sga-create-btn">
+                <i class="bi bi-plus-lg me-1"></i> Cadastrar profissional
             </a>
         </div>
 
@@ -42,6 +42,7 @@ renderStaffTable users = [hsx|
                 <th>Nome</th>
                 <th>E-mail</th>
                 <th>Perfil</th>
+                <th>Ações</th>
             </tr>
         </thead>
         <tbody>
@@ -56,6 +57,16 @@ renderStaffUser user = [hsx|
         <td>{nomeUsuario user}</td>
         <td>{user.email}</td>
         <td>{nomePerfil user.role_}</td>
+        <td>
+            <a href={ShowStaffUserAction user.id}
+               class="btn btn-sm btn-outline-primary sga-action-btn me-1">
+                <i class="bi bi-eye me-1"></i> Ver
+            </a>
+            <a href={EditStaffUserAction user.id}
+               class="btn btn-sm btn-outline-secondary sga-action-btn">
+                <i class="bi bi-pencil-square me-1"></i> Editar
+            </a>
+        </td>
     </tr>
 |]
 

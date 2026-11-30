@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
 /* SGA-Func — Identidade visual */
 
 :root {
@@ -338,4 +340,342 @@ h1, h2, h3, h4, h5 {
     background: #526477;
     border-color: #526477;
     color: white;
+}
+
+/* SGA - Layout roxo com menu lateral */
+
+:root {
+    --sga-teal: #7042bf;
+    --sga-dark: #211a35;
+    --sga-bg: #f7f6fb;
+    --sga-border: #e5e0ee;
+    --sga-text: #252039;
+}
+
+body {
+    background: var(--sga-bg);
+    color: var(--sga-text);
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    padding-left: 240px;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    color: #28213e;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+/* Menu lateral */
+
+.navbar.bg-dark {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 240px;
+    height: 100vh;
+    margin: 0 !important;
+    background: #211a35 !important;
+    padding: 28px 14px;
+    border-right: 1px solid #382b53;
+    box-shadow: 3px 0 18px rgba(30, 20, 55, 0.08);
+    z-index: 1050;
+    align-items: stretch;
+}
+
+.navbar > .container {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0;
+    height: 100%;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: 800;
+    color: white !important;
+    padding: 0 14px 24px;
+    margin: 0 0 20px;
+    border-bottom: 1px solid #47365f;
+}
+
+.navbar .d-flex {
+    display: flex !important;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 7px !important;
+    flex: 1;
+    width: 100%;
+    overflow-y: auto;
+}
+
+.navbar a.text-white {
+    display: block;
+    padding: 12px 15px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #e8e1f5 !important;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.navbar a.text-white:hover,
+.navbar a.text-white:focus {
+    background: #6840ae;
+    color: white !important;
+}
+
+.navbar form {
+    margin-top: auto;
+    padding-top: 15px;
+}
+
+.navbar .btn-outline-light {
+    width: 100%;
+    text-align: left;
+    border-color: #5a4a74;
+    padding: 11px 15px;
+}
+
+/* Conteudo */
+
+main.container {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 30px;
+}
+
+.card {
+    border-color: #e7e1ee;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(42, 28, 70, 0.04);
+}
+
+.sga-dashboard .sga-metric,
+.sga-dashboard .sga-average {
+    border-left-color: #7042bf;
+}
+
+.sga-dashboard .sga-metric .display-6,
+.sga-dashboard .sga-average .display-6 {
+    color: #7042bf;
+}
+
+.sga-dashboard .sga-metric .card-body::before,
+.sga-dashboard .sga-average .card-body::before {
+    background-color: #f0eafb;
+}
+
+/* Tabelas e botoes */
+
+.table thead th,
+.sga-dashboard > table.table th,
+.sga-dashboard > section.card .table th {
+    background: #eee9f7;
+    color: #34264d;
+}
+
+.btn-primary {
+    background: #7042bf;
+    border-color: #7042bf;
+}
+
+.btn-primary:hover {
+    background: #5932a0;
+    border-color: #5932a0;
+}
+
+.btn-outline-primary {
+    color: #7042bf;
+    border-color: #7042bf;
+}
+
+.btn-outline-primary:hover {
+    background: #7042bf;
+    border-color: #7042bf;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #7042bf;
+    box-shadow: 0 0 0 3px rgba(112, 66, 191, 0.12);
+}
+
+/* Telas menores */
+
+@media (max-width: 850px) {
+    body {
+        padding-left: 0;
+    }
+
+    .navbar.bg-dark {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .navbar > .container {
+        height: auto;
+    }
+
+    .navbar .d-flex {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .navbar-brand {
+        margin-bottom: 10px;
+    }
+
+    .navbar form {
+        margin-top: 0;
+    }
+
+    main.container {
+        padding-top: 20px;
+    }
+}
+
+
+
+/* ===== Refino visual: ícones + fonte mais encorpada ===== */
+
+body,
+button,
+input,
+select,
+textarea,
+table,
+th,
+td,
+label,
+a {
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+body,
+p,
+label,
+.form-control,
+.form-select,
+.table,
+.table th,
+.table td {
+    font-weight: 500;
+}
+
+h1, h2, h3, h4, h5, h6,
+.navbar-brand,
+.sga-brand {
+    font-weight: 800 !important;
+    letter-spacing: -0.4px;
+}
+
+.navbar-brand.sga-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 29px;
+}
+
+.navbar-brand.sga-brand i {
+    font-size: 22px;
+}
+
+.nav-link-sga {
+    display: flex !important;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+}
+
+.nav-link-sga i {
+    font-size: 15px;
+    width: 18px;
+    text-align: center;
+    opacity: 0.95;
+}
+
+.navbar .btn-outline-light,
+.nav-logout-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700 !important;
+}
+
+.nav-logout-btn i {
+    font-size: 15px;
+}
+
+.btn,
+.btn-primary,
+.btn-outline-primary,
+.btn-outline-secondary,
+.btn-outline-danger,
+.btn-success {
+    font-weight: 700 !important;
+    letter-spacing: -0.1px;
+}
+
+.table th {
+    font-weight: 700 !important;
+}
+
+.table td {
+    font-weight: 500 !important;
+}
+
+/* SGA - Botoes de cadastro e acoes */
+
+.sga-create-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.sga-action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 11px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    border-color: #ded4f0;
+    color: #6540a7;
+    background: #f8f5ff;
+}
+
+.sga-action-btn:hover {
+    background: #7042bf;
+    color: #fff;
+    border-color: #7042bf;
+}
+
+.sga-action-btn i {
+    font-size: 13px;
+}
+
+
+/* SGA - Pagina ativa no menu */
+
+.navbar a.nav-link-sga.sga-active {
+    background: #6940b4 !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    box-shadow: inset 3px 0 0 #b99bff;
+}
+
+.navbar a.nav-link-sga.sga-active i {
+    color: #ffffff;
 }
