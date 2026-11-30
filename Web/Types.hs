@@ -89,4 +89,7 @@ data StaffUsersController
     = StaffUsersAction
     | NewStaffUserAction
     | CreateStaffUserAction
+    | ShowStaffUserAction { staffUserId :: !(Id User) }
+    | EditStaffUserAction { staffUserId :: !(Id User) }
+    | UpdateStaffUserAction { staffUserId :: !(Id User) }
     deriving (Eq, Show, Data)

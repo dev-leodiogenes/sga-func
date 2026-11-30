@@ -33,7 +33,7 @@ renderCourse course = [hsx|
         <td>{course.name}</td>
         <td>{course.workloadHours}</td>
         <td>
-            <a href={ShowCourseAction course.id} class="btn btn-sm btn-outline-primary">Ver</a>
+            <a href={ShowCourseAction course.id} class="btn btn-sm btn-outline-primary sga-action-btn"><i class="bi bi-eye me-1"></i> Ver</a>
             {editCourseButton course}
         </td>
     </tr>
@@ -42,11 +42,11 @@ renderCourse course = [hsx|
 createCourseButton :: Html
 createCourseButton =
     if (currentUser.role_ == "admin" || currentUser.role_ == "coordenador")
-        then [hsx|<a href={NewCourseAction} class="btn btn-primary">Nova disciplina</a>|]
+        then [hsx|<a href={NewCourseAction} class="btn btn-primary sga-create-btn"><i class="bi bi-plus-lg me-1"></i> Cadastrar disciplina</a>|]
         else mempty
 
 editCourseButton :: Course -> Html
 editCourseButton course =
     if (currentUser.role_ == "admin" || currentUser.role_ == "coordenador")
-        then [hsx|<a href={EditCourseAction course.id} class="btn btn-sm btn-outline-secondary">Editar</a>|]
+        then [hsx|<a href={EditCourseAction course.id} class="btn btn-sm btn-outline-secondary sga-action-btn"><i class="bi bi-pencil-square me-1"></i> Editar</a>|]
         else mempty
