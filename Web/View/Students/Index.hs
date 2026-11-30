@@ -17,7 +17,7 @@ instance View IndexView where
                     <th>Matricula</th>
                     <th>Nome</th>
                     <th>E-mail</th>
-                    <th>Acoes</th>
+                    <th>Ações</th>
                 </tr>
             </thead>
             <tbody>

@@ -26,7 +26,7 @@ instance View IndexView where
                     <th>Avaliacao</th>
                     <th>Disciplina</th>
                     <th>Periodo</th>
-                    <th>Acoes</th>
+                    <th>Ações</th>
                 </tr>
             </thead>
             <tbody>

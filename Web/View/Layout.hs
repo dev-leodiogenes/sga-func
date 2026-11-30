@@ -11,6 +11,7 @@ defaultLayout inner = [hsx|
             <meta name="viewport" content="width=device-width, initial-scale=1" />
             <title>SGA - Sistema de Gestao Academica</title>
             <link rel="stylesheet" href="/static/prod.css" />
+            <link rel="stylesheet" href="/static/app.css" />
         </head>
         <body>
             <nav class="navbar navbar-dark bg-dark mb-4">

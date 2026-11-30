@@ -22,6 +22,7 @@ data IndexView = IndexView
 
 instance View IndexView where
     html IndexView { .. } = [hsx|
+        <div class="sga-dashboard">
         <h1>Painel academico</h1>
         <p class="text-muted">Indicadores e notas por disciplina, calculados no PostgreSQL.</p>
         <form method="GET" action={DashboardAction} class="mb-4">
@@ -47,7 +48,7 @@ instance View IndexView where
             {metricCard "Disciplinas" totalCourses}
             {metricCard "Matriculas" totalEnrollments}
         </div>
-        <section class="card mb-4">
+        <section class="card mb-4 sga-average">
             <div class="card-body">
                 <h2 class="h5">Media geral de notas</h2>
                 <p class="display-6 mb-0">{formatAverage averageGrade}</p>
@@ -91,12 +92,13 @@ instance View IndexView where
                 </div>
             </div>
         </section>
+        </div>
     |]
 
 metricCard :: Text -> Int -> Html
 metricCard title value = [hsx|
     <div class="col-md-4">
-        <div class="card h-100"><div class="card-body">
+        <div class="card h-100 sga-metric"><div class="card-body">
             <h2 class="h6 text-muted">{title}</h2>
             <p class="display-6 mb-0">{value}</p>
         </div></div>

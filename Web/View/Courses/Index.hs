@@ -17,7 +17,7 @@ instance View IndexView where
                     <th>Codigo</th>
                     <th>Nome</th>
                     <th>Carga horaria</th>
-                    <th>Acoes</th>
+                    <th>Ações</th>
                 </tr>
             </thead>
             <tbody>

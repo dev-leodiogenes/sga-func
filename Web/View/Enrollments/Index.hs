@@ -29,7 +29,7 @@ instance View IndexView where
                     <th>Estudante</th>
                     <th>Disciplina</th>
                     <th>Periodo</th>
-                    <th>Acoes</th>
+                    <th>Ações</th>
                 </tr>
             </thead>
             <tbody>
